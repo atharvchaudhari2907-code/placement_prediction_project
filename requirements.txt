@@ -1,0 +1,28 @@
+# ============================================================
+# requirements.txt
+# PROJECT: Placement Data Analysis & Prediction System
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# Core Data Science
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+joblib>=1.3.0
+
+# Web Application
+streamlit>=1.28.0
+
+# Database (optional — for live MySQL connection)
+mysql-connector-python>=8.0.0
+SQLAlchemy>=2.0.0
+
+# Utilities
+openpyxl>=3.1.0
